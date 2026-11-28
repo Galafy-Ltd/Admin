@@ -40,6 +40,9 @@ export const usePermissions = ({ role }: UsePermissionsProps) => {
         rolePermissions.add(PERMISSIONS.VIEW_FINANCIAL_REPORTS);
         rolePermissions.add(PERMISSIONS.VIEW_AUDIT_LOGS);
         rolePermissions.add(PERMISSIONS.ADJUST_INTERNAL_BALANCES);
+        rolePermissions.add(PERMISSIONS.VIEW_REFERRALS);
+        rolePermissions.add(PERMISSIONS.MANAGE_REFERRAL_CAMPAIGNS);
+        rolePermissions.add(PERMISSIONS.MANAGE_REFERRAL_REDEMPTIONS);
         break;
 
       case ROLES.FINANCE_ADMIN:
@@ -47,6 +50,8 @@ export const usePermissions = ({ role }: UsePermissionsProps) => {
         rolePermissions.add(PERMISSIONS.VIEW_FINANCIAL_REPORTS);
         rolePermissions.add(PERMISSIONS.VIEW_AUDIT_LOGS);
         rolePermissions.add(PERMISSIONS.ADJUST_INTERNAL_BALANCES);
+        rolePermissions.add(PERMISSIONS.VIEW_REFERRALS);
+        rolePermissions.add(PERMISSIONS.MANAGE_REFERRAL_REDEMPTIONS);
         break;
 
       case ROLES.SUPPORT:
@@ -61,6 +66,7 @@ export const usePermissions = ({ role }: UsePermissionsProps) => {
         rolePermissions.add(PERMISSIONS.VIEW_FINANCIAL_REPORTS);
         rolePermissions.add(PERMISSIONS.VIEW_CONFIG);
         rolePermissions.add(PERMISSIONS.VIEW_AUDIT_LOGS);
+        rolePermissions.add(PERMISSIONS.VIEW_REFERRALS);
         break;
     }
 

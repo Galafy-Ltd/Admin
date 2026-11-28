@@ -18,6 +18,9 @@ export const PERMISSIONS = {
   MANAGE_ADMINS: 'manage_admins',
   VIEW_ADMINS: 'view_admins',
   ADJUST_INTERNAL_BALANCES: 'adjust_internal_balances',
+  VIEW_REFERRALS: 'view_referrals',
+  MANAGE_REFERRAL_CAMPAIGNS: 'manage_referral_campaigns',
+  MANAGE_REFERRAL_REDEMPTIONS: 'manage_referral_redemptions',
 } as const;
 
 export const ROLES = {

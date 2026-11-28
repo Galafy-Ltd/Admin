@@ -12,6 +12,7 @@ import {
   Settings,
   ScrollText,
   MessageSquare,
+  UserPlus,
 } from 'lucide-react';
 import { cn } from '@/lib/utils/cn';
 import { useAuth } from '@/lib/hooks/useAuth';
@@ -23,6 +24,7 @@ const navigation = [
   { name: 'Events', href: '/events', icon: Calendar },
   { name: 'Users', href: '/users', icon: Users },
   { name: 'Transactions', href: '/transactions', icon: CreditCard },
+  { name: 'Referrals', href: '/referrals', icon: UserPlus, permission: PERMISSIONS.VIEW_REFERRALS },
   { name: 'Withdrawals', href: '/withdrawals', icon: Wallet },
   { name: 'Reminder', href: '/messages', icon: MessageSquare, permission: PERMISSIONS.SEND_KYC_REMINDERS },
   { name: 'Notifications', href: '/notifications', icon: Bell },

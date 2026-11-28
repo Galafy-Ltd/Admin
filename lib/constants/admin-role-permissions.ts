@@ -30,6 +30,9 @@ export const ADMIN_ROLE_PERMISSIONS: Record<string, string[]> = {
     'Manage withdrawals',
     'View notifications',
     'View dashboard',
+    'View referrals',
+    'Manage referral campaigns',
+    'Manage referral redemptions',
   ],
   FINANCE_ADMIN: [
     'View users',
@@ -43,6 +46,8 @@ export const ADMIN_ROLE_PERMISSIONS: Record<string, string[]> = {
     'View withdrawals',
     'Manage withdrawals',
     'View dashboard',
+    'View referrals',
+    'Manage referral redemptions',
   ],
   SUPPORT: [
     'View users',
@@ -94,6 +99,9 @@ export const ADMIN_ROLE_PERMISSIONS: Record<string, string[]> = {
     'View withdrawals',
     'View notifications',
     'View dashboard',
+    'View referrals',
+    'Manage referral campaigns',
+    'Manage referral redemptions',
   ],
   VIEW_ONLY: [
     'View users',
@@ -109,6 +117,7 @@ export const ADMIN_ROLE_PERMISSIONS: Record<string, string[]> = {
     'View withdrawals',
     'View notifications',
     'View dashboard',
+    'View referrals',
   ],
 };
 
