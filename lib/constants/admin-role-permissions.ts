@@ -86,6 +86,7 @@ export const ADMIN_ROLE_PERMISSIONS: Record<string, string[]> = {
     'View transactions',
     'View financial reports',
     'View KYC requests',
+    'Send KYC reminders',
     'Manage config',
     'View config',
     'View support tickets',

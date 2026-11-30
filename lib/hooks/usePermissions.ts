@@ -40,6 +40,7 @@ export const usePermissions = ({ role }: UsePermissionsProps) => {
         rolePermissions.add(PERMISSIONS.VIEW_FINANCIAL_REPORTS);
         rolePermissions.add(PERMISSIONS.VIEW_AUDIT_LOGS);
         rolePermissions.add(PERMISSIONS.ADJUST_INTERNAL_BALANCES);
+        rolePermissions.add(PERMISSIONS.SEND_KYC_REMINDERS);
         rolePermissions.add(PERMISSIONS.VIEW_REFERRALS);
         rolePermissions.add(PERMISSIONS.MANAGE_REFERRAL_CAMPAIGNS);
         rolePermissions.add(PERMISSIONS.MANAGE_REFERRAL_REDEMPTIONS);
