@@ -188,7 +188,8 @@ export function canOpenReconciliation(customer?: Customer | null): boolean {
 
 /** True unless the user has completed Tier 3 KYC. */
 export function canSendKycReminder(customer?: Customer | null): boolean {
-  if (!customer) return false;
+  // No customer record = Tier 0 (not started) — still eligible for reminders
+  if (!customer) return true;
   const tier = getCustomerTier(customer);
   return !(tier === 'Tier_3' && isTier3Complete(customer));
 }
